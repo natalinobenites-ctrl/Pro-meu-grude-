@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<title>Para Sara 💌</title>
+<style>
+    body {
+        margin: 0;
+        padding: 0;
+        font-family: "Georgia", serif;
+        background: linear-gradient(180deg, #000000, #1a0014, #330026);
+        color: #fff;
+        overflow-x: hidden;
+    }
+
+    .titulo-principal {
+        text-align: center;
+        margin-top: 80px;
+        font-size: 34px;
+        opacity: 0;
+        animation: fadeIn 2s forwards ease-in-out;
+    }
+
+    @keyframes fadeIn {
+        to { opacity: 1; }
+    }
+
+    /* CARTA ANIMADA ABRINDO */
+    .carta-container {
+        width: 180px;
+        margin: 20px auto 10px auto;
+        cursor: pointer;
+    }
+
+    .carta-img {
+        width: 100%;
+        transition: transform 1.5s ease-in-out;
+    }
+
+    .carta-aberta {
+        transform: rotateX(180deg);
+    }
+
+    .container {
+        width: 85%;
+        max-width: 800px;
+        margin: 40px auto;
+        background: rgba(255, 255, 255, 0.05);
+        padding: 25px;
+        border-radius: 12px;
+        backdrop-filter: blur(4px);
+    }
+
+    h2 {
+        font-size: 26px;
+        color: #ff9acb;
+        text-align: center;
+    }
+
+    p {
+        line-height: 1.6;
+        font-size: 18px;
+        white-space: pre-line;
+    }
+
+    /* Chuva */
+    .coraçao {
+        position: fixed;
+        top: -10px;
+        color: #ff4da6;
+        animation: fall linear infinite;
+        opacity: 0.8;
+    }
+
+    @keyframes fall {
+        to {
+            transform: translateY(110vh);
+            opacity: 0;
+        }
+    }
+
+    /* Joguinho */
+    .quiz-box {
+        text-align: center;
+        margin-top: 40px;
+    }
+
+    .quiz-pergunta {
+        font-size: 22px;
+        margin-bottom: 20px;
+        color: #ffb6da;
+    }
+
+    .quiz-btn {
+        padding: 12px 28px;
+        margin: 10px;
+        font-size: 20px;
+        border: none;
+        border-radius: 10px;
+        background: #ff4da6;
+        color: #fff;
+        cursor: pointer;
+        transition: 0.3s;
+    }
+
+    .quiz-btn:hover {
+        transform: scale(1.05);
+        background: #ff7abf;
+    }
+
+    .quiz-resultado {
+        margin-top: 20px;
+        font-size: 20px;
+        color: #ffd5ec;
+    }
+
+    .assinatura {
+        text-align: center;
+        margin-top: 50px;
+        font-size: 20px;
+        color: #ffc1d9;
+        opacity: 0.8;
+    }
+</style>
+</head>
+<body>
+
+<!-- Música -->
+<audio autoplay loop>
+    <source src="psiloveyou.mp3" type="audio/mp3">
+</audio>
+
+<h1 class="titulo-principal">💌 Com amor e carinho, para: Sara (Amor ❤️)</h1>
+
+<!-- CARTA ABRINDO -->
+<div class="carta-container">
+    <img src="https://cdn-icons-png.flaticon.com/512/686/686589.png" class="carta-img" id="carta">
+</div>
+
+<script>
+document.getElementById("carta").onclick = () => {
+    document.getElementById("carta").classList.toggle("carta-aberta");
+};
+</script>
+
+
+<!-- TEXTOS ROMÂNTICOS PRINCIPAIS -->
+<div class="container">
+    <h2>Meu amor ❤️</h2>
+    <p>
+Às vezes eu paro pra pensar em tudo que a gente vive e, sinceramente, eu só consigo agradecer por ter você na minha vida. ✨
+Você é a pessoa mais incrível que já passou pelo meu caminho: carinhosa, inteligente, parceira, engraçada, cheia de luz… você muda o meu dia só de existir. 💖
+
+Eu sei que eu tenho meus defeitos.
+Sou teimoso, inseguro, às vezes complicado demais, penso demais, sinto demais… e nem sempre sei demonstrar tudo o que passa aqui dentro da forma certa. Mas uma coisa eu tenho muito claro: eu quero ser melhor por você e por nós. 🌹
+
+Quero aprender a controlar minhas falhas, crescer como homem, amadurecer como parceiro. Quero ser aquele cara que te passa paz, segurança, que te apoia em cada sonho, que te aplaude em cada conquista e te abraça firme em cada fase difícil. 🫂✨
+Você merece um amor leve, firme, presente — e eu quero ser esse amor pra você.
+
+Quando eu penso em futuro, é você que aparece na cena.
+Penso na gente vencendo junto, conquistando nossas coisas, criando planos, rindo das nossas histórias, viajando, realizando, construindo um lugar nosso no mundo. 🏠💍
+Quero ser teu porto seguro, teu melhor amigo, teu amor e teu cúmplice em tudo.
+
+Eu sei que não sou perfeito, mas tenho a vontade sincera de evoluir, de aprender, de mudar o que for preciso. Porque você vale o esforço, vale o cuidado, vale cada tentativa. 💘
+
+Obrigado por ser essa mulher incrível, que me escolhe, que me aguenta, que me entende, que me ensina.
+Eu admiro você em cada detalhe: no jeito que fala, no jeito que pensa, no jeito que sente. Você é única, e eu sei a preciosidade que eu tenho do meu lado. 💎❤️
+
+Quero caminhar com você por muito tempo, te respeitando, te honrando e amando cada parte de quem você é.
+Você não é só a mulher que eu amo hoje, é a mulher que eu quero ao meu lado no amanhã e em todos os depois. 🌙✨
+
+Com todo o meu carinho, todo o meu respeito
+e todo o meu amor por você. 💌💕
+    </p>
+</div>
+
+
+<div class="container">
+    <h2>Nossa história ❤️</h2>
+    <p>
+Lembra no começo de tudo, quando você me chamou de ‘autista’? kkkkk 😅
+Quem diria que daquela brincadeira ia nascer tanta coisa boa, né?
+
+A gente se conheceu do nada, começou a jogar Roblox, foi se acostumando com a presença um do outro e, quando vimos, já tava diferente… já tinha carinho, já tinha saudade, já tinha vontade de estar junto o tempo todo.
+
+Tudo entre a gente aconteceu rápido:
+A gente se conheceu rápido, se apegou rápido e começou um compromisso rápido. Mas apesar de ter sido rápido, foi verdadeiro. ❤️
+
+Nossa história ainda é curtinha, mas é daquelas que já marcou, que já deixa o coração quentinho só de lembrar de como tudo começou e de como você se tornou tão especial pra mim em tão pouco tempo.
+    </p>
+</div>
+
+
+<div class="container">
+    <h2>Sonhos Juntos 💍✨</h2>
+    <p>
+Meu maior sonho com você é simples, mas é enorme ao mesmo tempo:
+é acordar todo dia e te ver do meu lado, construir uma vida juntos, casar com você, dividir a rotina, as risadas, os planos e até o cansaço.
+
+Quero chegar do meu serviço cansado e encontrar você em casa, me esperando com um sorriso no rosto, sabendo que é com você que eu volto, é com você que eu descanso, é com você que a vida faz sentido. 🥹🏠❤️
+
+Nosso sonho é ter um futuro juntos — do jeitinho que a gente brinca, planeja e sente: eu e você, lado a lado, pra tudo. 💍✨
+    </p>
+</div>
+
+
+<!-- JOGUINHO DO AMOR -->
+<div class="container quiz-box">
+    <div class="quiz-pergunta">💘 Amor, se você errar me deve um açaí 😏💜  
+        <br><br>Qual é o jogador que é meu maior ídolo?</div>
+
+    <button class="quiz-btn" onclick="responder('kaka')">KAKA</button>
+    <button class="quiz-btn" onclick="responder('cr7')">CR7</button>
+
+    <div class="quiz-resultado" id="resultado"></div>
+</div>
+
+<script>
+function responder(resp) {
+    let res = document.getElementById("resultado");
+
+    if (resp === "kaka") {
+        res.innerHTML = "😍 ACERTOU! Agora eu te devo um açaí, amor! 🍦💘";
+    } else {
+        res.innerHTML = "😭 ERROOOOOOU! Agora você me deve um açaí, amor! 🍦💜";
+    }
+}
+</script>
+
+
+<!-- ASSINATURA FINAL -->
+<div class="assinatura">
+ASSINANDO POR: <br>
+<b>Natalino Benites Monteiro (seu grude) ❤️</b>
+</div>
+
+
+<!-- CHUVA -->
+<script>
+function criarCoracao() {
+    const cor = document.createElement("div");
+    cor.classList.add("coraçao");
+    cor.innerHTML = Math.random() > 0.5 ? "💖" : "🌸";
+    cor.style.left = Math.random() * 100 + "vw";
+    cor.style.fontSize = (15 + Math.random() * 25) + "px";
+    cor.style.animationDuration = (4 + Math.random() * 6) + "s";
+    document.body.appendChild(cor);
+
+    setTimeout(() => { cor.remove(); }, 10000);
+}
+
+setInterval(criarCoracao, 400);
+</script>
+
+</body>
+</html>
